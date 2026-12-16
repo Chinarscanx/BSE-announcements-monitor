@@ -8,7 +8,7 @@ import json
 import os
 import datetime
 
-RSS_URL = "https://www.bseindia.com/data/xml/announcements.xml"
+RSS_URL = "https://www.bseindia.com/data/xml/announcements.aspx"
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 HEADERS = {
     "User-Agent": USER_AGENT,
